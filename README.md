@@ -1,34 +1,27 @@
- Kişisel Bütçe ve Hedef Tasarruf Planlayıcı
+# Kişisel Bütçe ve Hedef Tasarruf Planlayıcı
 
 BLI 1117 Programlama Temelleri ekip projesi (Konu 4). C# ile yazılmıştır.
 
-Amaç
-
+## Amaç
 Kullanıcının bütçesini takip etmesine ve belirlediği tasarruf hedefine ulaşmak için plan yapmasına yardımcı olmak.
 
-Özellikler
+## Özellikler
+- Gelir ve gider girişi
+- Tasarruf hedefi belirleme
+- Hedefe yönelik hesaplama
+- Hatalı girişlere karşı kontrol
 
-* Gelir ve gider girişi
-* Tasarruf hedefi belirleme
-* Hedefe yönelik hesaplama
-* Hatalı girişlere karşı kontrol
-
-Çalıştırma
-
-1. Depoyu klonlayın: `git clone <sentolga2008-dotcom/Kisisel-Butce-ve-Hedef-Tasarruf-Planlayici: C# dilinde yazılmıştır>`
+## Çalıştırma
+1. Depoyu klonlayın: `sentolga2008-dotcom/Kisisel-Butce-ve-Hedef-Tasarruf-Planlayici: C# dilinde yazılmıştır>`
 2. Projeyi Visual Studio ile açın.
 3. `F5` ile çalıştırın.
 
-Ekip ve Görev Paylaşımı
+## Ekip Üyeleri
+| Ad Soyad | Bölüm |
+|---|---|
+| Tolga Şen | Bilgisayar Teknolojileri |
+| Cevat Akyol | Bilgisayar Teknolojileri |
 
-|Üye|Bölüm|
-|-|-|
-|<Tolga Şen 1>| |< bilgisayar teknolojileri >|
-|<Cevat Akyol 2>| |< bilgisayar teknolojileri >|
-
-Git Kullanımı
-
+## Git Kullanımı
 Proje GitHub üzerinde commit, Fork ve Pull Request adımlarıyla geliştirilmiştir.
-
-
 

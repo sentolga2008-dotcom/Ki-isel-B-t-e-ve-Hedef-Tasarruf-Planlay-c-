@@ -23,8 +23,8 @@ Ekip ve Görev Paylaşımı
 
 |Üye|Bölüm|
 |-|-|
-|<Tolga Şen 1>| |<bilgisayar teknolojileri >|
-|<Cevat Akyol 2>| |<bilgisayar teknolojileri >|
+|<Tolga Şen 1>| |< bilgisayar teknolojileri >|
+|<Cevat Akyol 2>| |< bilgisayar teknolojileri >|
 
 Git Kullanımı
 
